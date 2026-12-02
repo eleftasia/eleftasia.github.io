@@ -9,8 +9,8 @@ csl: nature-note.csl
 
 ## Journal articles
 
-- [@Dreyer2026GCAD]
 - [@Anderson2026yEvo]
+- [@Dreyer2026GCAD]
 
 ## Preprints
 

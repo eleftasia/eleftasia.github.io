@@ -9,17 +9,17 @@ title: Publications
 
 ## Journal articles
 
-- Dreyer, K. S., Nguyen, A. V., Bora, G. G., Redus, L. E., Edelstein, H.
-  I., Garcia, J. J., **Anastasia, E.**, Dray, K. E., Leonard, J. N. &
-  Mangan, N. M. GCAD: A computational framework for mammalian genetic
-  program computer-aided design. *ACS Synthetic Biology*
-  doi:[10.1021/acssynbio.5c00670](https://doi.org/10.1021/acssynbio.5c00670)
 - Anderson, L., Schoch, J., **Anastasia, E.**, Azeemi, F., Zeng, Z., Wang,
   V., Gorjifard, S., Matos-Nieves, A., Safer, J., Iqbal, S. &
   Dunham, M. J. The yEvo mutation browser: Enhancing student
   understanding of experimental evolution and genomics through
   interactive data visualization. *Genome Biology and Evolution* **18**,
   evag271 (2026)
+  doi:[10.1021/acssynbio.5c00670](https://doi.org/10.1021/acssynbio.5c00670)
+- Dreyer, K. S., Nguyen, A. V., Bora, G. G., Redus, L. E., Edelstein, H.
+  I., Garcia, J. J., **Anastasia, E.**, Dray, K. E., Leonard, J. N. &
+  Mangan, N. M. GCAD: A computational framework for mammalian genetic
+  program computer-aided design. *ACS Synthetic Biology*
 
 ## Preprints
 
