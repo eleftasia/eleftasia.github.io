@@ -9,12 +9,12 @@ csl: nature-note.csl
 
 ## Journal articles
 
-- [@Dreyer2025GCAD]
+- [@Dreyer2026GCAD]
+- [@Anderson2026yEvo]
 
 ## Preprints
 
-- [@Koeppel2026Shredseq]
-- [@Anderson2025yEvo]
+- [@Koeppel2026ShredseqPreprint]
 
 ## Conference posters
 
